@@ -1,0 +1,4 @@
+/target/
+
+# Git Context profile data
+.gitcontext/

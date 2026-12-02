@@ -1,0 +1,14 @@
+[Unit]
+Description=splitaudio PipeWire L/R channel routing manager
+After=pipewire.service wireplumber.service
+Wants=pipewire.service
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/splitaudio daemon
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target
+
